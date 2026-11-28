@@ -1,4 +1,10 @@
 {
   "verilog.linting.linter": "verilator",
-  "verilog.formatting.verilogHDL.formatter": "verible-verilog-format"
+  "verilog.formatting.verilogHDL.formatter": "verible-verilog-format",
+  "terminal.integrated.profiles.linux": {
+    "tt-devcontainer": {
+      "path": "devcontainer",
+      "args": ["exec", "--workspace-folder", "${workspaceFolder}", "bash"]
+    }
+  }
 }
