@@ -1,0 +1,1 @@
+grep -E 'timing__(setup|hold)__(ws|tns)' runs/wokwi/final/metrics.json

@@ -1,0 +1,1 @@
+read_db /mnt/c/Users/JOJOg/local/local_gits/protofetch_jsasic26/runs/wokwi/final/odb/tt_um_protofetch.odb
