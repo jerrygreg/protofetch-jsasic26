@@ -1,0 +1,15 @@
+{
+  "DESIGN_NAME": "tt_um_protofetch",
+  "VERILOG_FILES": [
+    "dir::project.v"
+  ],
+  "DIE_AREA": "0 0 1724.16 710.64",
+  "FP_DEF_TEMPLATE": "dir::../tt/tech/ihp-sg13cmos5l/def/tt_block_8x4_pgvdd.def",
+  "VDD_PIN": "VPWR",
+  "GND_PIN": "VGND",
+  "RT_MAX_LAYER": "Metal4",
+
+  "//": "For fast iteration",
+  "RUN_KLAYOUT_DRC": true,
+  "RUN_MAGIC_DRC": false
+}

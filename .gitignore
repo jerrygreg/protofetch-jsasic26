@@ -6,7 +6,7 @@
 runs
 ./tt/**
 tt_submission
-src/user_config.json
+# src/user_config.json
 src/config_merged.json
 test/sim_build
 test/__pycache__/
